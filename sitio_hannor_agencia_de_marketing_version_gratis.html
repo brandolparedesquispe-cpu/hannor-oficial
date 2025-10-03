@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hannor Agencia - Servicios Creativos</title>
+  <meta name="description" content="Hannor Agencia - Videomarketing, fotografía, diseño y podcasts. Servicios gratuitos por tiempo limitado." />
+  <style>
+    /* Reset & base */
+    :root{--accent:#ff6b6b;--dark:#0f1724;--muted:#6b7280}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;color:var(--dark);background:#fff}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ffb86b);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{font-weight:600;color:var(--muted)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr;gap:22px;align-items:center;padding:36px 0}
+    .hero-left h1{font-size:clamp(28px,5vw,42px);margin-bottom:12px}
+    .hero-left p{color:var(--muted);margin-bottom:18px}
+    .cta{display:flex;gap:12px}
+    .btn{padding:12px 16px;border-radius:10px;font-weight:700;border:0;cursor:pointer}
+    .btn-primary{background:var(--dark);color:#fff}
+    .btn-secondary{background:transparent;border:2px solid var(--dark)}
+
+    /* Grid cards */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:28px 0}
+    .card{border-radius:12px;padding:18px;border:1px solid #eef2f6;background:#fff}
+    .card h3{margin-bottom:8px}
+    .card p{color:var(--muted);font-size:0.95rem}
+
+    /* Portfolio */
+    .portfolio{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:18px 0}
+    .shot{height:160px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:#f7fafc;color:var(--muted);font-weight:700}
+
+    /* Contact */
+    .contact{display:grid;grid-template-columns:1fr;gap:12px;padding:18px;border-radius:12px;background:linear-gradient(180deg,#fff,#fbfbff);border:1px solid #eef2f6}
+    .form-row{display:flex;gap:12px}
+    input,textarea{width:100%;padding:12px;border-radius:8px;border:1px solid #e6e9ef}
+    textarea{min-height:120px}
+
+    footer{margin:28px 0;color:var(--muted);font-size:0.9rem;text-align:center}
+
+    /* Responsive */
+    @media(min-width:900px){
+      .hero{grid-template-columns:1fr 420px}
+      .contact{grid-template-columns:1fr 320px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">HA</div>
+        <div>
+          <div style="font-weight:800">Hannor Agencia</div>
+          <div style="font-size:0.85rem;color:var(--muted)">Marketing, video y creación</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-left">
+          <h1>Producción audiovisual y marketing que hace que la gente recuerde tu marca</h1>
+          <p>Ofrezco servicios gratuitos por lanzamiento: sesión fotográfica, clip corto para redes y un mini plan de promoción. Perfecto para emprendedores jóvenes.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="mailto:hannor@example.com?subject=Quiero%20tu%20oferta%20gratuita">Solicitar oferta gratis</a>
+            <a class="btn btn-secondary" href="#portafolio">Ver portafolio</a>
+          </div>
+
+          <div style="margin-top:18px;color:var(--muted)">
+            <strong>Disponible:</strong> Sesiones en Trujillo • Equipo: dron, gimbal, cámaras multicámara
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div style="border-radius:12px;overflow:hidden;border:1px solid #eef2f6">
+            <div style="padding:12px;background:#fff;display:flex;flex-direction:column;gap:8px">
+              <div style="font-weight:700">Oferta de lanzamiento</div>
+              <div style="color:var(--muted)">1 sesión de fotos (30 min) + 1 clip de 30s para TikTok/IG + 30 minutos de asesoría</div>
+              <div style="margin-top:10px;font-weight:800;color:var(--accent)">¡Gratis por tiempo limitado!</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicios">
+        <h2 style="margin-top:6px">Servicios</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Video corto para redes</h3>
+            <p>Clips de 15–60s pensados para engagement: hooks, cortes rítmicos y subtítulos listos.</p>
+          </div>
+          <div class="card">
+            <h3>Sesión fotográfica</h3>
+            <p>Fotos editorial y lifestyle para producto, equipo o retratos profesionales.</p>
+          </div>
+          <div class="card">
+            <h3>Diseño gráfico</h3>
+            <p>Flyers, banners, mockups y creatividades listas para publicar.</p>
+          </div>
+          <div class="card">
+            <h3>Podcast & entrevistas</h3>
+            <p>Grabación, edición y publicación para tu canal o programa HTV 2 (podcasts promocionales).</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="portafolio">
+        <h2>Portafolio (ejemplos)</h2>
+        <div class="portfolio">
+          <div class="shot">Video: Evento + dron</div>
+          <div class="shot">Flyer - Campaña Inmobiliaria</div>
+          <div class="shot">Entrevista - Podcast piloto</div>
+          <div class="shot">Sesión retrato urbano</div>
+        </div>
+        <div style="color:var(--muted);font-size:0.95rem;margin-top:8px">¿Quieres que agregue tus trabajos reales aquí? Sube 4–6 imágenes y reemplazo los placeholders.</div>
+      </section>
+
+      <section id="contacto" style="margin-top:18px">
+        <h2>Contacto</h2>
+        <div class="contact">
+          <div>
+            <div style="margin-bottom:8px;color:var(--muted)">Escribe tu mensaje y te responderé en menos de 48 horas</div>
+            <form action="mailto:hannor@example.com" method="post" enctype="text/plain">
+              <div class="form-row">
+                <input type="text" name="Nombre" placeholder="Tu nombre" required />
+                <input type="email" name="Email" placeholder="Tu email" required />
+              </div>
+              <div style="margin-top:8px"><input type="text" name="Asunto" placeholder="Asunto (ej: Oferta gratis)" required /></div>
+              <div style="margin-top:8px"><textarea name="Mensaje" placeholder="Cuéntame tu proyecto..." required></textarea></div>
+              <div style="margin-top:10px;display:flex;gap:8px">
+                <button class="btn btn-primary" type="submit">Enviar correo</button>
+                <a class="btn btn-secondary" href="tel:+51900000000">Llamar / WhatsApp</a>
+              </div>
+            </form>
+          </div>
+
+          <aside style="padding-left:6px;display:flex;flex-direction:column;gap:8px">
+            <div style="font-weight:700">Contactos rápidos</div>
+            <div style="color:var(--muted)">Email: hannor@example.com</div>
+            <div style="color:var(--muted)">Tel/WhatsApp: +51 900 000 000</div>
+            <div style="color:var(--muted)">Ubicación: Trujillo, Perú</div>
+            <div style="margin-top:8px">Sígueme: <a href="#">Instagram</a> · <a href="#">TikTok</a> · <a href="#">YouTube</a></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © "Hannor Agencia" — Producción audiovisual & marketing. Oferta gratuita para emprendedores jóvenes.
+    </footer>
+  </div>
+</body>
+</html>
